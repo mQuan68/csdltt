@@ -36,7 +36,11 @@ Thumbs.db
 .env
 .env.*
 backend/.env
+backend/.env.*
 frontend/.env*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
 .vercel/
 
 

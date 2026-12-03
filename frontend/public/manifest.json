@@ -1,0 +1,17 @@
+{
+  "name": "Hệ thống ngân hàng câu hỏi đa năng và tổ chức thi trực tuyến",
+  "short_name": "EdTech MongoDB",
+  "description": "Hệ thống ngân hàng câu hỏi đa năng và tổ chức thi trực tuyến trên MongoDB - Nhóm 4",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#6366F1",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
